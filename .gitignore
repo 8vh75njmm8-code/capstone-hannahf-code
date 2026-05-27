@@ -1,0 +1,13 @@
+# Proprietary / derived data — not for public repo
+raw_data/
+clean_data/
+outputs/
+
+# R artifacts
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# macOS
+.DS_Store

@@ -1,0 +1,4 @@
+# Exported regression tables (.html/.docx) are generated output, not source
+# code. Exclude them from GitHub's language statistics so the repository is
+# correctly detected as R.
+tables/** linguist-generated=true
